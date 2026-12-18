@@ -1,18 +1,43 @@
 # Виртуальное окружение
 .venv/
 venv/
+env/
 
 # Кэш Python
 __pycache__/
 *.py[cod]
+*$py.class
 
 # Jupyter
 .ipynb_checkpoints/
 *:Zone.Identifier
 
-# Данные и тяжелые файлы
+# Кэши и временные файлы
+.cache/
+.pytest_cache/
+
+# Данные и архивы (сырой датасет и выборки в GitHub не загружаем)
 data/
 *.csv
 *.zip
+*.gz
+*.tar
+*.tar.gz
 *.parquet
+
+# Веса и артефакты моделей
+*.joblib
 *.pkl
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+*.h5
+
+# ОС и IDE
+Thumbs.db
+.idea/
+.vscode/
